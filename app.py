@@ -4,7 +4,7 @@ import datetime
 
 app = Flask(__name__)
 
-API_KEY = "TU_API_KEY_AQUI"   # 🔑 Sustituye por tu clave de AEMET
+API_KEY = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwYWJsb2FtMjMwMTA0QGdtYWlsLmNvbSIsImp0aSI6ImY5YmQ5MzYxLTk1NjYtNDJlZi1hYzIyLWM2MGU2NzBhYWU5NCIsImlzcyI6IkFFTUVUIiwiaWF0IjoxNzU5NTkyNDUzLCJ1c2VySWQiOiJmOWJkOTM2MS05NTY2LTQyZWYtYWMyMi1jNjBlNjcwYWFlOTQiLCJyb2xlIjoiIn0.S4lxpKOk4dVoyOnMzWoz41bCuKwxqz8Rh72EuPxRy4Q"   # 🔑 Sustituye por tu clave de AEMET
 CITY_ID = "23050"             # Jaén
 
 @app.route("/")
@@ -61,3 +61,4 @@ def index():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
